@@ -7,12 +7,12 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "Hong Kong"
-title                    : "Wenqian CUI / Personal Website"
+locale                   : "en-HK"
+title                    : "Wenqian Cui"
 title_separator          : "-"
-name                     : &name "Wenqian CUI"
-description              : &description "personal description"
-url                      : https://dreamtheater123.github.io/dreamtheater123/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+name                     : &name "Wenqian Cui"
+description              : &description "Wenqian Cui is a Ph.D. candidate at The Chinese University of Hong Kong studying full-duplex voice agents, speech language models, and multimodal reasoning."
+url                      : https://dreamtheater123.github.io/dreamtheater123 # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "dreamtheater123"
 
@@ -22,9 +22,9 @@ repository               : "dreamtheater123"
 author:
   # Biographic information
   avatar           : "ID photo.jpg"
-  name             : "Wenqian CUI"
+  name             : "Wenqian Cui"
   pronouns         : # example: "she/her"  
-  bio              : # "Ph.D. student at The Chinese University of Hong Kong with a strong AI interest. Blend of academic research and hands-on industry engineering, specializing in Natural Language Processing and AI for music with works published. Actively seeking opportunities for research internships in NLP, aiming to leverage my refined skills in an industrial setting to contribute significantly to cutting-edge AI research and projects."
+  bio              : "Ph.D. Candidate in Computer Science"
   location         : <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=m4Hk7SoGAVGZqF5dSYboyXECAVDtBZ0J8tqWQ_YV5dw"></script> # "Hong Kong"
   employer         : "The Chinese University of Hong Kong"
   uri              : # <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=m4Hk7SoGAVGZqF5dSYboyXECAVDtBZ0J8tqWQ_YV5dw"></script>
@@ -56,7 +56,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "https://www.linkedin.com/in/wenqian-cui-8184b6211/"  # Username
+  linkedin         : "wenqian-cui-8184b6211"  # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
