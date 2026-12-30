@@ -1,80 +1,147 @@
 ---
 permalink: /
-title: "About"
+title: "Research"
+description: "Wenqian Cui is a Ph.D. candidate at The Chinese University of Hong Kong studying full-duplex voice agents, speech language models, and multimodal reasoning."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-Ph.D. student in the [Department of Computer Science and Engineering](https://www.cse.cuhk.edu.hk/) at [The Chinese University of Hong Kong](https://www.cuhk.edu.hk/), supervised by Prof. [Irwin King](https://www.cse.cuhk.edu.hk/irwin.king/home). Blend of academic research and hands-on industry engineering, specializing in Natural Language Processing and AI for music with works published. My research mainly focuses on Large Language Models, Natural Language Processing, and AI Music Generation. Actively seeking opportunities for research internships in NLP, aiming to leverage my refined skills in an industrial setting to contribute significantly to cutting-edge AI research and projects.
+I'm a Ph.D. candidate in the [Department of Computer Science and Engineering](https://www.cse.cuhk.edu.hk/) at [The Chinese University of Hong Kong](https://www.cuhk.edu.hk/), advised by Prof. [Irwin King](https://www.cse.cuhk.edu.hk/irwin.king/home).
 
-News
-======
-- **2025 May**: My paper "[VoxEval: Benchmarking the Knowledge Understanding Capabilities of End-to-End Spoken Language Models](https://arxiv.org/abs/2501.04962)" has been accepted by ACL 2025 main conference!
-- **2024 May**: My paper "[Recent Advances in Speech Language Models: A Survey](https://arxiv.org/pdf/2410.03751)" has been accepted by ACL 2025 main conference!
-- **2024 May**: My paper "Improving Conversational Capabilities of Speech Language Models via Generative Dual-channel Spoken Dialogue Learning" has been accepted by ICML 2025!
-- **2025 Jan.**: My paper "[VoxEval: Benchmarking the Knowledge Understanding Capabilities of End-to-End Spoken Language Models](https://arxiv.org/abs/2501.04962)" has been publicly released on arxiv.
-- **2024 Oct.**: My paper "[Recent Advances in Speech Language Models: A Survey](https://arxiv.org/pdf/2410.03751)" has been publicly released on arxiv.
-- **2024 Oct.**: One paper has been accepted for BIBM 2024.
-- **2024 Apr.**: My paper "[MoodLoopGP: Generating Emotion-Conditioned Loop Tablature Music with Multi-Granular Features](https://arxiv.org/abs/2401.12656)" has been nominated for the best paper award in EvoMUSART 2024 and have received the outstanding student award!
-- **2024 Jan.**: One paper has been accepted in EvoMUSART 2024.
-- **2024 Jan.**: I am starting my PhD study at the Chinese University of Hong Kong.
-- **2024 Dec.**: Developed and Open-sourced a [tool](https://github.com/dreamtheater123/calendar_gpt) that automatically adds calendar events based on text prompts powered by ChatGPT.
-- **2023 Jun.**: Preprint of My paper "[Exploring semantic information in disease: Simple Data Augmentation Techniques for Chinese Disease Normalization](https://arxiv.org/abs/2306.01931)" released on ArXiv.
-- **2022 Dec.**: One paper has been accepted in IEEE BigData 2022.
+I work on **speech and multimodal language models**. I'm particularly interested in full-duplex voice agents that can listen while speaking. How can an agent tell a brief “mm-hmm” from an interruption? If a listener corrects a detail mid-sentence, how quickly can the agent adapt its reply without losing the thread of the conversation?
 
-Publications
-======
-- **Cui, Wenqian**, Xiaoqi Jiao, Ziqiao Meng, and Irwin King. "VoxEval: Benchmarking the Knowledge Understanding Capabilities of End-to-End Spoken Language Models." arXiv preprint arXiv:2501.04962 (2025).
-- **Cui, Wenqian**, Dianzhi Yu, Xiaoqi Jiao, Ziqiao Meng, Guangyan Zhang, Qichao Wang, Yiwen Guo, and Irwin King. "Recent advances in speech language models: A survey." arXiv preprint arXiv:2410.03751 (2024).
-- Meng, Ziqiao, Qichao Wang, **Wenqian Cui**, Yifei Zhang, Bingzhe Wu, Irwin King, Liang Chen, and Peilin Zhao. "Parrot: Autoregressive Spoken Dialogue Language Modeling with Decoder-only Transformers." In Audio Imagination: NeurIPS 2024 Workshop AI-Driven Speech, Music, and Sound Generation.
-- **Cui, Wenqian**, Xiangling Fu, Shaohui Liu, Mingjun Gu, Xien Liu, Ji Wu, and Irwin King. "Data Augmentation Techniques for Chinese Disease Name Normalization." In 2024 IEEE International Conference on Bioinformatics and Biomedicine (BIBM), pp. 3134-3137. IEEE, 2024.
-- **Cui, Wenqian**, Pedro Sarmento, and Mathieu Barthet. "MoodLoopGP: Generating Emotion-Conditioned Loop Tablature Music with Multi-granular Features." In International Conference on Computational Intelligence in Music, Sound, Art and Design (Part of EvoStar), pp. 97-113. Cham: Springer Nature Switzerland, 2024.
-- Gu, Mingjun, **Wenqian Cui**, and Xiangling Fu. "BioSentEval: An Evaluation Toolkit for Chinese Medical Sentence Representation." In 2022 IEEE International Conference on Big Data (Big Data), pp. 3107-3111. IEEE, 2022.
-- Liu, Yijian, Junli Yang, and **Wenqian Cui**. "Simple, Fast, Accurate Object Detection based on Anchor-Free Method for High Resolution Remote Sensing Images." In IGARSS 2020-2020 IEEE International Geoscience and Remote Sensing Symposium, pp. 2443-2446. IEEE, 2020.
+I study these questions through model training and multi-turn evaluation. I also work on preserving the reasoning abilities of text language models while giving them access to cues such as pitch, timing, and emphasis.
 
+## News
 
+<ul class="research-news">
+  <li><span>Dec 2026</span><div><strong>ICLR 2027</strong> accepted our paper <em>What Makes a Good Full-Duplex SLM?</em> We studied how model architecture, training objectives, and data affect spoken dialogue.</div></li>
+  <li><span>Dec 2026</span><div>We released <a href="https://github.com/dreamtheater123/TextPro-SLM">six checkpoints and inference code</a> for <a href="https://arxiv.org/abs/2605.05927">TextPro-SLM</a>, our <strong>NeurIPS 2026</strong> work on combining text tokens with speech prosody.</div></li>
+  <li><span>Nov 2026</span><div><a href="https://doi.org/10.1145/3767308.3838667">SpeechSense</a>, our dataset for studying how tone of voice conveys sentiment, appeared at <strong>ACM Multimedia 2026</strong>.</div></li>
+  <li><span>Oct 2026</span><div>Our <a href="https://aclanthology.org/2026.findings-emnlp.349/">survey of audio reasoning</a> appeared in <strong>Findings of EMNLP 2026</strong>.</div></li>
+  <li><span>Sep 2026</span><div><a href="https://www.isca-archive.org/interspeech_2026/cui26_interspeech.html">TurnGuide</a> was selected for an <strong>Interspeech 2026</strong> long paper oral presentation. <a href="https://dreamtheater123.github.io/TurnGuide-Demo/">Listen to the demos</a>.</div></li>
+  <li><span>Jul 2026</span><div><a href="https://aclanthology.org/2026.findings-acl.263/">MTR-DuplexBench</a>, our benchmark for multi-turn full-duplex conversations, appeared in <strong>Findings of ACL 2026</strong>.</div></li>
+</ul>
 
+<details id="earlier-news">
+  <summary>Earlier news</summary>
+  <ul>
+    <li><strong>May 2025</strong> · <a href="https://aclanthology.org/2025.acl-long.818/">VoxEval</a> and our <a href="https://aclanthology.org/2025.acl-long.682/">speech language model survey</a> were accepted to ACL. <a href="https://proceedings.mlr.press/v267/wang25by.html">NTPP</a> was accepted to ICML.</li>
+    <li><strong>Dec 2024</strong> · Our <a href="https://arxiv.org/abs/2501.01195">work on Chinese disease name normalization</a> appeared at IEEE BIBM. I also released a <a href="https://github.com/dreamtheater123/calendar_gpt">calendar tool</a> for creating events from natural language.</li>
+    <li><strong>Apr 2024</strong> · <a href="https://arxiv.org/abs/2401.12656">MoodLoopGP</a> received a Best Paper nomination at EvoMUSART, where I received the Outstanding Student Award.</li>
+    <li><strong>Jan 2024</strong> · I began my Ph.D. at The Chinese University of Hong Kong.</li>
+    <li><strong>Jun 2023</strong> · We released a <a href="https://arxiv.org/abs/2306.01931">preprint on data augmentation for disease normalization</a>.</li>
+    <li><strong>Dec 2022</strong> · <a href="https://dblp.org/rec/conf/bigdataconf/GuCF22">BioSentEval</a> appeared at IEEE Big Data.</li>
+  </ul>
+</details>
 
+## Publications
 
-<!-- This is the front page of a website that is powered by the [academicpages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the respository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. You can fork [this repository](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and markdown files, add your own PDFs and other content, and have your own site for free, with no ads! An older version of this template powers my own personal website at [stuartgeiger.com](http://stuartgeiger.com), which uses [this Github repository](https://github.com/staeiou/staeiou.github.io).
+<sup>∗</sup> Equal contribution · [Google Scholar](https://scholar.google.com/citations?user=eFBIgV0AAAAJ) · [DBLP](https://dblp.org/pid/274/8687)
 
-A data-driven personal website
-======
-Like many other Jekyll-based GitHub Pages templates, academicpages makes you separate the website's content from its form. The content & metadata of your website are in structured markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
+### 2027
 
-Many of the features of dynamic content management systems (like Wordpress) can be achieved in this fashion, using a fraction of the computational resources and with far less vulnerability to hacking and DDoSing. You can also modify the theme to your heart's content without touching the content of your site. If you get to a point where you've broken something in Jekyll/HTML/CSS beyond repair, your markdown files describing your talks, publications, etc. are safe. You can rollback the changes or even delete the repository and start over -- just be sure to save the markdown files! Finally, you can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
+<ul class="research-papers">
+  <li>
+    <strong>What Makes a Good Full-Duplex SLM? A Systematic Study of Architecture, Objectives, and Data</strong>
+    <span class="byline"><b>Wenqian Cui</b>, Xu Zheng, Guangyan Zhang, Daxin Tan, Jinhu Qi, Irwin King</span>
+    <span class="venue">ICLR 2027 · Accepted</span>
+  </li>
+</ul>
 
-Getting started
-======
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this repository](https://github.com/academicpages/academicpages.github.io) by clicking the "fork" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](http://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
+### 2026
 
-Site-wide configuration
-------
-The main configuration file for the site is in the base directory in [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), which defines the content in the sidebars and other site-wide features. You will need to replace the default variables with ones about yourself and your site's github repository. The configuration file for the top menu is in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). For example, if you don't have a portfolio or blog posts, you can remove those items from that navigation.yml file to remove them from the header. 
+<ul class="research-papers">
+  <li>
+    <strong><a href="https://arxiv.org/abs/2605.05927">Minimizing Modality Gap from the Input Side: Your Speech LLM Can Be a Prosody-Aware Text LLM</a></strong>
+    <span class="byline"><b>Wenqian Cui</b>, Xiao-Hui Li, Daxin Tan, Qiyong Zheng, Irwin King</span>
+    <span class="venue">NeurIPS 2026 · <a href="https://github.com/dreamtheater123/TextPro-SLM">Code &amp; models</a></span>
+  </li>
+  <li>
+    <strong><a href="https://www.isca-archive.org/interspeech_2026/cui26_interspeech.html">TurnGuide: Enhancing Meaningful Full Duplex Spoken Interactions via Dynamic Turn-Level Text-Speech Interleaving</a></strong>
+    <span class="byline"><b>Wenqian Cui</b>, Lei Zhu, Xiao-Hui Li, Zhihan Guo, Haoli Bai, Lu Hou, Irwin King</span>
+    <span class="venue">Interspeech 2026 · Long Paper, Oral · <a href="https://github.com/dreamtheater123/TurnGuide">Code</a> · <a href="https://dreamtheater123.github.io/TurnGuide-Demo/">Audio demo</a></span>
+  </li>
+  <li>
+    <strong><a href="https://aclanthology.org/2026.findings-acl.263/">MTR-DuplexBench: Towards a Comprehensive Evaluation of Multi-Round Conversations for Full-Duplex Speech Language Models</a></strong>
+    <span class="byline">He Zhang<sup>∗</sup>, <b>Wenqian Cui</b><sup>∗</sup>, Haoning Xu, Xiao-Hui Li, Lei Zhu, Haoli Bai, Shaohua Ma, Irwin King</span>
+    <span class="venue">Findings of ACL 2026 · <a href="https://github.com/ZhangHe0918/MTR-DuplexBench">Code &amp; data</a></span>
+  </li>
+  <li>
+    <strong><a href="https://aclanthology.org/2026.findings-emnlp.349/">A Survey of Audio Reasoning in Audio Foundation Models</a></strong>
+    <span class="byline">Zhihan Guo<sup>∗</sup>, <b>Wenqian Cui</b><sup>∗</sup>, Guan-Ting Lin, Daxin Tan, Jingyao Li, Qiyong Zheng, Dingdong Wang, Jing Xiong, Han Shi, Jiaya Jia, Irwin King</span>
+    <span class="venue">Findings of EMNLP 2026</span>
+  </li>
+  <li>
+    <strong><a href="https://doi.org/10.1145/3767308.3838667">SpeechSense: A Paralinguistic-Focused Dataset for Fine-Grained Speech Sentiment Analysis</a></strong>
+    <span class="byline">Shicheng Ma, <b>Wenqian Cui</b>, Irwin King</span>
+    <span class="venue">ACM Multimedia 2026 · Dataset Track · <a href="https://github.com/Sher13cked/SpeechSense">Code &amp; data</a></span>
+  </li>
+  <li>
+    <strong><a href="https://arxiv.org/abs/2511.09853">ConSurv: Multimodal Continual Learning for Survival Analysis</a></strong>
+    <span class="byline">Dianzhi Yu, Conghao Xiong, Yankai Chen, <b>Wenqian Cui</b>, Xinni Zhang, Yifei Zhang, Hao Chen, Joseph J.Y. Sung, Irwin King</span>
+    <span class="venue">AAAI 2026 · <a href="https://github.com/LucyDYu/ConSurv">Code</a></span>
+  </li>
+  <li>
+    <strong><a href="https://arxiv.org/abs/2605.23989">Towards Trustworthy Agentic AI: A Comprehensive Survey of Safety, Robustness, Privacy, and System Security</a></strong>
+    <span class="byline">Jinhu Qi, Muzhi Li, Jiahong Liu, Yuqin Shu, Dianzhi Yu, Shicheng Ma, <b>Wenqian Cui</b>, Yiyang Zhao, Yiyi Chen, Ruoxi Jiang, Irwin King, Zenglin Xu</span>
+    <span class="venue">Preprint · 2026</span>
+  </li>
+</ul>
 
-Create content & metadata
-------
-For site content, there is one markdown file for each type of content, which are stored in directories like _publications, _talks, _posts, _teaching, or _pages. For example, each talk is a markdown file in the [_talks directory](https://github.com/academicpages/academicpages.github.io/tree/master/_talks). At the top of each markdown file is structured data in YAML about the talk, which the theme will parse to do lots of cool stuff. The same structured data about a talk is used to generate the list of talks on the [Talks page](https://academicpages.github.io/talks), each [individual page](https://academicpages.github.io/talks/2012-03-01-talk-1) for specific talks, the talks section for the [CV page](https://academicpages.github.io/cv), and the [map of places you've given a talk](https://academicpages.github.io/talkmap.html) (if you run this [python file](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.py) or [Jupyter notebook](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb), which creates the HTML for the map based on the contents of the _talks directory).
+### 2025
 
-**Markdown generator**
+<ul class="research-papers">
+  <li>
+    <strong><a href="https://aclanthology.org/2025.acl-long.818/">VoxEval: Benchmarking the Knowledge Understanding Capabilities of End-to-End Spoken Language Models</a></strong>
+    <span class="byline"><b>Wenqian Cui</b>, Xiaoqi Jiao, Ziqiao Meng, Irwin King</span>
+    <span class="venue">ACL 2025 · <a href="https://github.com/dreamtheater123/VoxEval">Code &amp; data</a></span>
+  </li>
+  <li>
+    <strong><a href="https://aclanthology.org/2025.acl-long.682/">Recent Advances in Speech Language Models: A Survey</a></strong>
+    <span class="byline"><b>Wenqian Cui</b>, Dianzhi Yu, Xiaoqi Jiao, Ziqiao Meng, Guangyan Zhang, Qichao Wang, Steven Y. Guo, Irwin King</span>
+    <span class="venue">ACL 2025 · <a href="https://github.com/dreamtheater123/Awesome-SpeechLM-Survey">Paper list</a></span>
+  </li>
+  <li>
+    <strong><a href="https://proceedings.mlr.press/v267/wang25by.html">NTPP: Generative Speech Language Modeling for Dual-Channel Spoken Dialogue via Next-Token-Pair Prediction</a></strong>
+    <span class="byline">Qichao Wang, Ziqiao Meng, <b>Wenqian Cui</b>, Yifei Zhang, Pengcheng Wu, Bingzhe Wu, Irwin King, Liang Chen, Peilin Zhao</span>
+    <span class="venue">ICML 2025</span>
+  </li>
+  <li>
+    <strong><a href="https://aclanthology.org/2025.emnlp-main.260/">From General Reward to Targeted Reward: Improving Open-ended Long-context Generation Models</a></strong>
+    <span class="byline">Zhihan Guo, Jiele Wu, <b>Wenqian Cui</b>, Yifei Zhang, Minda Hu, Yufei Wang, Irwin King</span>
+    <span class="venue">EMNLP 2025</span>
+  </li>
+</ul>
 
-I have also created [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual markdown files that will be properly formatted for the academicpages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the markdown files, then commit and push them to the GitHub repository.
+### 2020–2024
 
-How to edit your site's GitHub repository
-------
-Many people use a git client to create files on their local computer and then push them to GitHub's servers. If you are not familiar with git, you can directly edit these configuration and markdown files directly in the github.com interface. Navigate to a file (like [this one](https://github.com/academicpages/academicpages.github.io/blob/master/_talks/2012-03-01-talk-1.md) and click the pencil icon in the top right of the content preview (to the right of the "Raw | Blame | History" buttons). You can delete a file by clicking the trashcan icon to the right of the pencil icon. You can also create new files or upload files by navigating to a directory and clicking the "Create new file" or "Upload files" buttons. 
-
-Example: editing a markdown file for a talk
-![Editing a markdown file for a talk](/images/editing-talk.png)
-
-For more info
-------
-More info about configuring academicpages can be found in [the guide](https://academicpages.github.io/markdown/). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful. -->
+<ul class="research-papers">
+  <li>
+    <strong><a href="https://openreview.net/pdf?id=Ttndg2Jl5F">Parrot: Autoregressive Spoken Dialogue Language Modeling with Decoder-only Transformers</a></strong>
+    <span class="byline">Ziqiao Meng, Qichao Wang, <b>Wenqian Cui</b>, Yifei Zhang, Bingzhe Wu, Irwin King, Liang Chen, Peilin Zhao</span>
+    <span class="venue">NeurIPS 2024 · Audio Imagination Workshop</span>
+  </li>
+  <li>
+    <strong><a href="https://arxiv.org/abs/2501.01195">Data Augmentation Techniques for Chinese Disease Name Normalization</a></strong>
+    <span class="byline"><b>Wenqian Cui</b>, Xiangling Fu, Shaohui Liu, Mingjun Gu, Xien Liu, Ji Wu, Irwin King</span>
+    <span class="venue">IEEE BIBM 2024</span>
+  </li>
+  <li>
+    <strong><a href="https://arxiv.org/abs/2401.12656">MoodLoopGP: Generating Emotion-Conditioned Loop Tablature Music with Multi-granular Features</a></strong>
+    <span class="byline"><b>Wenqian Cui</b>, Pedro Sarmento, Mathieu Barthet</span>
+    <span class="venue">EvoMUSART 2024 · Best Paper Nominee</span>
+  </li>
+  <li>
+    <strong><a href="https://dblp.org/rec/conf/bigdataconf/GuCF22">BioSentEval: An Evaluation Toolkit for Chinese Medical Sentence Representation</a></strong>
+    <span class="byline">Mingjun Gu, <b>Wenqian Cui</b>, Xiangling Fu</span>
+    <span class="venue">IEEE Big Data 2022</span>
+  </li>
+  <li>
+    <strong><a href="https://doi.org/10.1109/IGARSS39084.2020.9324301">Simple, Fast, Accurate Object Detection Based on Anchor-Free Method for High Resolution Remote Sensing Images</a></strong>
+    <span class="byline">Yijian Liu, Junli Yang, <b>Wenqian Cui</b></span>
+    <span class="venue">IEEE IGARSS 2020</span>
+  </li>
+</ul>
