@@ -147,6 +147,9 @@ include:
   - _pages
   - files
 exclude:
+  - _pages/cv.md
+  - _pages/cv_pic.jpg
+  - "_pages/CV_CWQ_CUHK_RESEARCH_EN.*"
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
